@@ -14,3 +14,14 @@
 ## uselib()
 
 ## location()
+
+## http_error()
+
+## addlogfile()
+
+## lockfwrite()
+
+## array_end()
+
+## gen_uniqid()
+
