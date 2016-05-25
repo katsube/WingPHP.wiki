@@ -10,3 +10,7 @@
 * [array_end()](#array_end) - 配列の最後の要素を取得する
 * [gen_uniqid()](#gen_uniqid) - ユニークなIDを擬似的に生成する
 
+
+## uselib()
+
+## location()
