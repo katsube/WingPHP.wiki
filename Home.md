@@ -8,6 +8,9 @@
   * [[Controller]]
   * [[Model]]
   * [[View]]
+  * Library
+    * [[Cache]]
+    * [[Sendmail]]
 * [[License]]
 
 ## Updates
