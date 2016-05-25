@@ -10,7 +10,9 @@
   * [[View]]
   * Library
     * [[Cache]]
+    * [[Logger]]
     * [[Sendmail]]
+    * [[Markdown]]
 * [[License]]
 
 ## Updates
