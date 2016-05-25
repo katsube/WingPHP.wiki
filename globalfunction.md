@@ -1,3 +1,5 @@
+[[&lt;&lt;&nbsp;Home|Home]]
+
 # WingPHP Global Functions
 
 * [uselib()](#uselib) - 指定ライブラリを読み込む
