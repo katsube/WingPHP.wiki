@@ -3,11 +3,13 @@
 ## Index
 * [[QuickStart]]
 * Reference
-  * [[Global Function|globalfunction]]
-  * [[Global Conf|globalconf]]
-  * [[Controller]]
-  * [[Model]]
-  * [[View]]
+  * Global
+    * [[Function|globalfunction]]
+    * [[Conf|globalconf]]
+  * MVC
+    * [[Controller]]
+    * [[Model]]
+    * [[View]]
   * Library
     * [[Cache]]
     * [[Logger]]
