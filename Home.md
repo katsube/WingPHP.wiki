@@ -20,6 +20,7 @@
 ## Updates
 
 ## License
+### WingPHP
 WingPHP is MIT License.
 
 > The MIT License
@@ -45,3 +46,15 @@ WingPHP is MIT License.
 * https://opensource.org/licenses/mit-license.php
 * https://osdn.jp/projects/opensource/wiki/licenses%2FMIT_license
 
+
+### Smarty
+Smarty is LGPL.
+
+* https://github.com/katsube/WingPHP/blob/master/lib/Smarty/3.1/COPYING.lib
+* https://github.com/smarty-php/smarty/blob/master/COPYING.lib
+
+### Parsedown
+Parsedown is MIT License.
+
+* https://github.com/katsube/WingPHP/blob/master/lib/Markdown/parsedown/LICENSE.txt
+* https://github.com/erusev/parsedown/blob/master/LICENSE.txt
