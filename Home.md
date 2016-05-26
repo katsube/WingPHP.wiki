@@ -15,6 +15,8 @@
     * [[Logger]]
     * [[Sendmail]]
     * [[Markdown]]
-* [[License]]
+* [License](#license)
 
 ## Updates
+
+## License
