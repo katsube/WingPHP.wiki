@@ -4,7 +4,7 @@
 * [[QuickStart]]
 * Reference
   * Global
-    * [[Function|globalfunction]]
+    * [[Function|globalfunctions]]
     * [[Conf|globalconf]]
   * MVC
     * [[Controller]]
